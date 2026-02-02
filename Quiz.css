@@ -1,0 +1,65 @@
+body{
+    width: 100%;
+    height: 615px;
+    background: url(./rm171-aew-06.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    overflow: hidden;
+} 
+#Container{
+    width: 500px;
+    height: 550px;
+    text-align: center;
+    border-radius: 30px;
+    position: absolute;
+    top: 10px;
+    left: 30%;
+    background-color: transparent;
+}
+#Quiz_Game_Heading{
+    font-size: 30px;
+    font-weight: bold;
+    color: hotpink;
+    margin-top: 15px;
+}
+#Questions{
+    font-size: 25px;
+    font-weight: bold;
+    color: red;
+}
+#Options{
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.Optionsbtn{
+    background-color: lightpink;
+    outline: none;
+    border: none;
+    width: 400px;
+    height: 65px;
+    margin-top: 10px;
+    font-size: 15px;
+    border-radius: 20px;
+}
+#Score{
+    width: fit-content;
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    color: skyblue;
+    top: 15px;
+    left: 75%;
+}
+#Skip{
+    border: none;
+    outline: none;
+    width: 80px;
+    position: absolute;
+    top: 550px;
+    left: 50px;
+    background-color: cadetblue;
+    border-radius: 20px;
+}
